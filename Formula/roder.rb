@@ -1,9 +1,9 @@
 class Roder < Formula
   desc "Rust-native TUI coding agent and event-driven agent harness"
   homepage "https://github.com/RoderAI/roder"
-  url "https://github.com/RoderAI/roder/releases/download/roder%2Fv0.7.79/roder-aarch64-apple-darwin.tar.gz"
-  version "0.7.79"
-  sha256 "99454a270b7cc733b271d0ea9bd9d19a9706e305cd24de3850aab17a8ba904b7"
+  url "https://github.com/RoderAI/roder/releases/download/roder%2Fv0.7.80/roder-aarch64-apple-darwin.tar.gz"
+  version "0.7.80"
+  sha256 "d299c1d89cccfc412818dcb9116b17220b164a15ef301d595593d4942fbe92ec"
   head "https://github.com/RoderAI/roder.git", branch: "master"
 
   option "with-source", "Build from source instead of installing the signed release binary"
@@ -11,8 +11,8 @@ class Roder < Formula
   depends_on "rust" => :build if build.head? || build.with?("source")
 
   resource "source" do
-    url "https://github.com/RoderAI/roder/archive/refs/tags/roder/v0.7.79.tar.gz"
-    sha256 "1c5ced58d2f061e192a09ca70c582424d055209f0aeebf90247e0b1c105951e9"
+    url "https://github.com/RoderAI/roder/archive/refs/tags/roder/v0.7.80.tar.gz"
+    sha256 "b551ada8315db0f0a8152ff13406a3219e1b2964c5d0448d7fb83bdbb30a3fd0"
   end
 
   def install
